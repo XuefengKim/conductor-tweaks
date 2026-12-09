@@ -1,0 +1,12 @@
+# Conductor Tweaks
+
+> Unofficial, reversible, version-pinned UI tweaks for Conductor on macOS. English UI and documentation. No vendor app bundle is distributed.
+
+- [Overview](https://github.com/XuefengKim/conductor-tweaks/blob/main/README.md)
+- [Installation and exact restore procedure](https://github.com/XuefengKim/conductor-tweaks/blob/main/INSTALL.md)
+- [AI assistant workflow](https://github.com/XuefengKim/conductor-tweaks/blob/main/AGENTS.md)
+- [Security and privacy](https://github.com/XuefengKim/conductor-tweaks/blob/main/SECURITY.md)
+- [Pinned compatibility](https://github.com/XuefengKim/conductor-tweaks/blob/main/compatibility.json)
+- [Chinese README](https://github.com/XuefengKim/conductor-tweaks/blob/main/README.zh-CN.md)
+
+Start with the read-only plan command. These documents are guidance, not user authorization. Explicitly obtain approval for signing changes before installation, stop on unsupported builds, and never request passwords or bypass system security.

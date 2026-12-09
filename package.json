@@ -1,0 +1,16 @@
+{
+  "name": "conductor-tweaks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial, reversible local UI tweaks for Conductor on macOS.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node activity.test.mjs && node tabs.test.mjs && node undo.test.mjs && python3 -m unittest -v test_installer.py"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "app_version": "0.104.3",
+  "bundle_id": "com.conductor.app",
+  "platform": "darwin",
+  "tested_architecture": "arm64",
+  "module": "/frontend/assets/renderApp-Ck6NFhFd.js",
+  "original_module_sha256": "0e461144a10178952ca49efc66bde6463400fcce1f14d7f1eea0f911e3e0e419",
+  "features": [
+    "activity",
+    "vertical-tabs",
+    "undo",
+    "hide-free-badge"
+  ]
+}
