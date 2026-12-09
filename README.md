@@ -8,6 +8,16 @@ Conductor Tweaks adds a recent-chat Activity view, vertical chat tabs, and undo 
 
 This is a local application patch toolkit, **not an official Conductor plugin or a supported plugin API**. It patches your own installed copy. No Conductor application bundle, chat history, credentials, or vendor JavaScript bundle is distributed here.
 
+## Unofficial project and usage notice
+
+- **Independent community project.** This toolkit is provided free of charge for UI customization. It is not affiliated with, endorsed by, or sponsored by Conductor or its owners. No official authorization for this toolkit is claimed.
+- **No paid-feature unlocks.** Hiding the FREE label is a cosmetic change only; it does not change your plan, billing, usage limits, or access rights. Do not use this toolkit to evade payment or access restrictions.
+- **Your Conductor license still applies.** This repository does not grant permission to modify or redistribute Conductor. Review the [Conductor terms](https://www.conductor.build/terms) and obtain any required permission before use. Free distribution, noncommercial intent, and these notices do not themselves establish authorization or eliminate legal responsibility.
+- **Source-only distribution.** No Conductor app bundle or extracted vendor module is included. Minimal compatibility strings identify local patch locations. Conductor's software, trademarks, and other third-party materials remain subject to their owners' rights; the MIT license covers only this project's original code.
+- **Experimental; no warranty.** Local patching and re-signing can affect app security, stability, updates, and Keychain prompts. Review [SECURITY.md](SECURITY.md), keep a verified backup, and use the toolkit at your own risk, subject to applicable law and the [MIT license](LICENSE).
+
+Rights holders with a concern may [open an issue](https://github.com/XuefengKim/conductor-tweaks/issues) identifying the affected material and the basis of the concern. Maintainers will review it and consider appropriate changes or removal. Please do not include confidential information in public issues.
+
 ## Features
 
 | Feature | Behavior |
